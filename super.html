@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Amin Imtiaz Shaon | Personal Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset & basic styles */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Roboto', sans-serif; line-height: 1.6; color: #333; background: linear-gradient(to right, #f0f4f8, #d9e2ec); }
+        .container { width: 90%; max-width: 1000px; margin: auto; padding: 2rem 0; }
+
+        /* Header */
+        header { text-align: center; padding: 5rem 0 3rem 0; background: #4a90e2; color: white; position: relative; }
+        .profile-img { width: 150px; height: 150px; border-radius: 50%; border: 5px solid white; margin-bottom: 1rem; animation: float 3s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-15px); } }
+        .name { font-size: 2.5rem; font-weight: 700; margin-bottom: 0.5rem; }
+        .subtitle { font-size: 1.1rem; font-weight: 400; }
+
+        /* About */
+        .about { background: #fff; padding: 4rem 0; text-align: center; }
+        .about h2 { margin-bottom: 1.5rem; font-size: 2rem; color: #4a90e2; }
+        .about p { font-size: 1.1rem; line-height: 1.8; max-width: 800px; margin: auto; }
+
+        /* Skills */
+        .skills { padding: 4rem 0; background: #e6f0fa; text-align: center; }
+        .skills h2 { margin-bottom: 2rem; font-size: 2rem; color: #4a90e2; }
+        .skill { margin-bottom: 1.5rem; max-width: 500px; margin-left: auto; margin-right: auto; }
+        .skill span { display: block; font-weight: 600; margin-bottom: 0.5rem; }
+        .bar { background: #ccc; height: 20px; border-radius: 10px; overflow: hidden; }
+        .fill { background: #4a90e2; height: 100%; width: 0; border-radius: 10px; transition: width 2s ease; }
+
+        /* Contact */
+        .contact { background: #fff; padding: 4rem 0; text-align: center; }
+        .contact a { color: #4a90e2; font-weight: 600; text-decoration: none; }
+        .contact a:hover { text-decoration: underline; }
+
+        /* Footer */
+        footer { background: #333; color: white; padding: 2rem 0; text-align: center; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="yourphoto.jpg" alt="Al Amin Imtiaz Shaon" class="profile-img">
+            <h1 class="name">Al Amin Imtiaz Shaon</h1>
+            <p class="subtitle">Aspiring Chartered Accountant | Devoted to Prayer | Inspired by Prophet Muhammad (peace be upon him)</p>
+        </div>
+    </header>
+
+    <section class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>
+                I am currently studying in the first year of Intermediate at Thakurgaon Government College. I am 18 years old. 
+                One of my greatest passions is offering the five daily prayers, which I sincerely strive to perform regularly.
+                My biggest inspiration in life is Prophet Muhammad (peace be upon him), who is the greatest human being to ever walk the Earth.
+                As long as I am alive, my goal is to become a Chartered Accountant (CA).
+            </p>
+        </div>
+    </section>
+
+    <section class="skills">
+        <div class="container">
+            <h2>Skills & Interests</h2>
+            <div class="skill">
+                <span>HTML & CSS</span>
+                <div class="bar"><div class="fill" data-width="90%"></div></div>
+            </div>
+            <div class="skill">
+                <span>JavaScript</span>
+                <div class="bar"><div class="fill" data-width="75%"></div></div>
+            </div>
+            <div class="skill">
+                <span>Python</span>
+                <div class="bar"><div class="fill" data-width="70%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p>Connect with me on <a href="https://www.facebook.com/md.shaon.724530" target="_blank">Facebook</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Al Amin Imtiaz Shaon. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Animate skill bars on scroll
+        const skillBars = document.querySelectorAll('.fill');
+
+        window.addEventListener('scroll', () => {
+            const scrollPos = window.scrollY + window.innerHeight;
+
+            skillBars.forEach(bar => {
+                const parent = bar.parentElement.parentElement;
+                if (scrollPos > parent.offsetTop + 100) {
+                    bar.style.width = bar.getAttribute('data-width'); // animate to target width
+                }
+            });
+        });
+    </script>
+</body>
+</html>
